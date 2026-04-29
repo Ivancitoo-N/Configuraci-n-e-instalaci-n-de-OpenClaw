@@ -71,7 +71,12 @@ Guía de diagnóstico y solución de errores
 
 
 Estado de Cuentas
-CuentaEstadoVersión 1 (principal)❌ Rate limitedVersión 2 (ivancitouso)✅ FuncionandoVersión 3 (gravity 1)❌ Rate limitedVersión 4 (gravity 2)✅ FuncionandoVersión 5❌ Rate limitedVersión 6❌ Rate limited
+Versión 1 ❌ Rate limited
+Versión 2 ✅ Funcionando
+Versión 3 ❌ Rate limited
+Versión 4 ✅ Funcionando
+Versión 5 ❌ Rate limited
+Versión 6 ❌ Rate limited
 
 ⚠️ Ejecutar ~/.openclaw/scripts/key-health.sh para detectar y activar automáticamente la primera key operativa.
 
